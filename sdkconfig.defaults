@@ -1,0 +1,5 @@
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_FILENAME="partitions.csv"
+# Offset por defecto 0x8000 (no cambies esto a menos que sepas lo que haces)
+# CONFIG_PARTITION_TABLE_OFFSET=0x8000

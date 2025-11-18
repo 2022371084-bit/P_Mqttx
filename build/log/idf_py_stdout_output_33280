@@ -1,0 +1,188 @@
+Command: c:\Users\david\esp\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\david\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p COM6 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\david\mqttx\build\mqttx.elf C:\Users\david\mqttx\build\bootloader\bootloader.elf --force-color -m 'c:\Users\david\esp\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\david\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'COM6'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Nov  5 2025 19:18:27[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot:  3 storage          Unknown data     01 82 00110000 0007d000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (87) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=30444h (197700) map[0m
+[0;32mI (162) esp_image: segment 1: paddr=0004046c vaddr=3ffb0000 size=03f1ch ( 16156) load[0m
+[0;32mI (168) esp_image: segment 2: paddr=00044390 vaddr=40080000 size=0bc88h ( 48264) load[0m
+[0;32mI (187) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=a60d4h (680148) map[0m
+[0;32mI (420) esp_image: segment 4: paddr=000f60fc vaddr=4008bc88 size=0c3ech ( 50156) load[0m
+[0;32mI (440) esp_image: segment 5: paddr=001024f0 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (452) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (452) boot: Disabling RNG early entropy source...[0m
+[0;32mI (462) cpu_start: Multicore app[0m
+[0;32mI (471) cpu_start: Pro cpu start user code[0m
+[0;32mI (471) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (471) app_init: Application information:[0m
+[0;32mI (471) app_init: Project name:     mqttx[0m
+[0;32mI (475) app_init: App version:      1[0m
+[0;32mI (478) app_init: Compile time:     Nov  5 2025 19:17:27[0m
+[0;32mI (483) app_init: ELF file SHA256:  e3d2e2962...[0m
+[0;32mI (487) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (491) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (495) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (499) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (503) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (509) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8610 len 000279F0 (158 KiB): DRAM[0m
+[0;32mI (519) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (525) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (530) heap_init: At 40098074 len 00007F8C (31 KiB): IRAM[0m
+[0;32mI (537) spi_flash: detected chip: generic[0m
+[0;32mI (539) spi_flash: flash io: dio[0m
+[0;33mW (542) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (554) legacy_touch_driver: legacy touch driver is deprecated, please migrate to use driver/touch_sens.h[0m
+[0;32mI (565) main_task: Started on CPU0[0m
+[0;32mI (575) main_task: Calling app_main()[0m
+[0;32mI (605) wifi:wifi driver task: 3ffc05f8, prio:23, stack:6656, core=0[0m
+[0;32mI (615) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (615) wifi:wifi certification version: v7.0[0m
+[0;32mI (615) wifi:config NVS flash: enabled[0m
+[0;32mI (615) wifi:config nano formatting: disabled[0m
+[0;32mI (625) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (625) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (625) wifi:Init management short buffer num: 32[0m
+[0;32mI (635) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (635) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (645) wifi:Init static rx buffer num: 10[0m
+[0;32mI (645) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (655) wifi_init: rx ba win: 6[0m
+[0;32mI (655) wifi_init: accept mbox: 6[0m
+[0;32mI (655) wifi_init: tcpip mbox: 32[0m
+[0;32mI (655) wifi_init: udp mbox: 6[0m
+[0;32mI (665) wifi_init: tcp mbox: 6[0m
+[0;32mI (665) wifi_init: tcp tx win: 5760[0m
+[0;32mI (665) wifi_init: tcp rx win: 5760[0m
+[0;32mI (675) wifi_init: tcp mss: 1440[0m
+[0;32mI (675) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (675) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (685) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (695) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (775) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (815) wifi:mode : sta (d4:8a:fc:cf:a7:f8)[0m
+[0;32mI (815) wifi:enable tsf[0m
+[0;32mI (815) ESP32_TOUCH_MQTT: Conectando a WiFi: David...[0m
+[0;32mI (855) ESP32_TOUCH_MQTT: Sistema SPIFFS montado correctamente[0m
+[0;32mI (955) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (955) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (965) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (975) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (995) wifi:connected with David, aid = 2, channel 1, BW20, bssid = b2:c7:74:be:f6:89[0m
+[0;32mI (995) wifi:security: WPA2-PSK, phy: bgn, rssi: -50[0m
+[0;32mI (1005) wifi:pm start, type: 1[0m
+
+[0;32mI (1005) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (1005) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (1015) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (1025) wifi:<ba-add>idx:0 (ifx:0, b2:c7:74:be:f6:89), tid:0, ssn:0, winSize:64[0m
+[0;32mI (2055) esp_netif_handlers: sta ip: 192.168.189.200, mask: 255.255.255.0, gw: 192.168.189.44[0m
+[0;32mI (2055) ESP32_TOUCH_MQTT: WiFi conectado correctamente ✅[0m
+[0;32mI (2355) ESP32_TOUCH_MQTT: Calibrando sensores...[0m
+[0;32mI (5175) esp-x509-crt-bundle: Certificate validated[0m
+[0;33mW (6735) mqtt_client: Connection refused, not authorized[0m
+[1;31mE (6745) mqtt_client: MQTT connect failed[0m
+[0;33mW (6745) ESP32_TOUCH_MQTT: Desconectado del broker MQTT ⚠️[0m
+[0;32mI (23005) esp-x509-crt-bundle: Certificate validated[0m
+[0;33mW (24355) mqtt_client: Connection refused, not authorized[0m
+[1;31mE (24355) mqtt_client: MQTT connect failed[0m
+[0;33mW (24355) ESP32_TOUCH_MQTT: Desconectado del broker MQTT ⚠️[0m
+[0;32mI (40195) esp-x509-crt-bundle: Certificate validated[0m
+[0;33mW (42165) mqtt_client: Connection refused, not authorized[0m
+[1;31mE (42165) mqtt_client: MQTT connect failed[0m
+[0;33mW (42175) ESP32_TOUCH_MQTT: Desconectado del broker MQTT ⚠️[0m
+[0;32mI (58425) esp-x509-crt-bundle: Certificate validated[0m
+[0;33mW (59575) mqtt_client: Connection refused, not authorized[0m
+[1;31mE (59575) mqtt_client: MQTT connect failed[0m
+[0;33mW (59585) ESP32_TOUCH_MQTT: Desconectado del broker MQTT ⚠️[0m
+[0;32mI (75425) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (76985) ESP32_TOUCH_MQTT: Conectado al broker MQTT ✅[0m
+[0;32mI (89255) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (89555) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (89855) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (90155) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (90455) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (90755) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (91055) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (149255) ESP32_TOUCH_MQTT: RIGHT -> enviado[0m
+[0;32mI (149555) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (149855) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (150155) ESP32_TOUCH_MQTT: DOWN -> enviado[0m
+[0;32mI (155555) ESP32_TOUCH_MQTT: RIGHT -> enviado[0m
+[0;32mI (155855) ESP32_TOUCH_MQTT: RIGHT -> enviado[0m
+[0;32mI (156155) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (156455) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (156755) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (157055) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (157355) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (157655) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (162155) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (162455) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (162755) ESP32_TOUCH_MQTT: DOWN -> enviado[0m
+[0;32mI (163055) ESP32_TOUCH_MQTT: LEFT -> enviado[0m
+[0;32mI (163955) ESP32_TOUCH_MQTT: LEFT -> enviado[0m
+[0;32mI (164255) ESP32_TOUCH_MQTT: DOWN -> enviado[0m
+[0;32mI (164555) ESP32_TOUCH_MQTT: LEFT -> enviado[0m
+[0;32mI (164855) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (165155) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (165455) ESP32_TOUCH_MQTT: RIGHT -> enviado[0m
+[0;32mI (183755) ESP32_TOUCH_MQTT: DOWN -> enviado[0m
+[0;32mI (184055) ESP32_TOUCH_MQTT: DOWN -> enviado[0m
+[0;32mI (184355) ESP32_TOUCH_MQTT: DOWN -> enviado[0m
+[0;32mI (184655) ESP32_TOUCH_MQTT: DOWN -> enviado[0m
+[0;32mI (184955) ESP32_TOUCH_MQTT: DOWN -> enviado[0m
+[0;32mI (185255) ESP32_TOUCH_MQTT: DOWN -> enviado[0m
+[0;32mI (185555) ESP32_TOUCH_MQTT: DOWN -> enviado[0m
+[0;32mI (185855) ESP32_TOUCH_MQTT: DOWN -> enviado[0m
+[0;32mI (186455) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (186755) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (187055) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (187355) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (187655) ESP32_TOUCH_MQTT: RIGHT -> enviado[0m
+[0;32mI (187955) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (359555) ESP32_TOUCH_MQTT: DOWN -> enviado[0m
+[0;32mI (359855) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (360155) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (360455) ESP32_TOUCH_MQTT: DOWN -> enviado[0m
+[0;32mI (360755) ESP32_TOUCH_MQTT: DOWN -> enviado[0m
+[0;32mI (361055) ESP32_TOUCH_MQTT: DOWN -> enviado[0m
+[0;32mI (365855) ESP32_TOUCH_MQTT: RIGHT -> enviado[0m
+[0;32mI (366155) ESP32_TOUCH_MQTT: RIGHT -> enviado[0m
+[0;32mI (366455) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (366755) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (367055) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (367355) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (367655) ESP32_TOUCH_MQTT: DOWN -> enviado[0m
+[0;32mI (367955) ESP32_TOUCH_MQTT: DOWN -> enviado[0m
+[0;32mI (368255) ESP32_TOUCH_MQTT: LEFT -> enviado[0m
+[0;32mI (371255) ESP32_TOUCH_MQTT: LEFT -> enviado[0m
+[0;32mI (371555) ESP32_TOUCH_MQTT: DOWN -> enviado[0m
+[0;32mI (371855) ESP32_TOUCH_MQTT: DOWN -> enviado[0m
+[0;32mI (372155) ESP32_TOUCH_MQTT: DOWN -> enviado[0m
+[0;32mI (372455) ESP32_TOUCH_MQTT: DOWN -> enviado[0m
+[0;32mI (372755) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (373055) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (373355) ESP32_TOUCH_MQTT: UP -> enviado[0m
+[0;32mI (373655) ESP32_TOUCH_MQTT: RIGHT -> enviado[0m

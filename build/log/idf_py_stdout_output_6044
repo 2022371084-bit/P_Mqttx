@@ -1,0 +1,195 @@
+Command: c:\Users\david\esp\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\david\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p COM6 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\david\mqttx\build\mqttx.elf C:\Users\david\mqttx\build\bootloader\bootloader.elf --force-color -m 'c:\Users\david\esp\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\david\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'COM6'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Nov  5 2025 19:18:27[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot:  3 storage          Unknown data     01 82 00110000 0007d000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (87) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1f3bch (127932) map[0m
+[0;32mI (138) esp_image: segment 1: paddr=0002f3e4 vaddr=3ffb0000 size=00c34h (  3124) load[0m
+[0;32mI (140) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=a5fc0h (679872) map[0m
+[0;32mI (374) esp_image: segment 3: paddr=000d5fe8 vaddr=3ffb0c34 size=032e8h ( 13032) load[0m
+[0;32mI (379) esp_image: segment 4: paddr=000d92d8 vaddr=40080000 size=18074h ( 98420) load[0m
+[0;32mI (418) esp_image: segment 5: paddr=000f1354 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (430) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (430) boot: Disabling RNG early entropy source...[0m
+[0;32mI (440) cpu_start: Multicore app[0m
+[0;32mI (449) cpu_start: Pro cpu start user code[0m
+[0;32mI (449) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (449) app_init: Application information:[0m
+[0;32mI (449) app_init: Project name:     mqttx[0m
+[0;32mI (453) app_init: App version:      1[0m
+[0;32mI (456) app_init: Compile time:     Nov  5 2025 19:17:27[0m
+[0;32mI (461) app_init: ELF file SHA256:  495dfff12...[0m
+[0;32mI (466) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (469) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (473) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (477) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (481) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (487) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (492) heap_init: At 3FFB8610 len 000279F0 (158 KiB): DRAM[0m
+[0;32mI (498) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (503) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (509) heap_init: At 40098074 len 00007F8C (31 KiB): IRAM[0m
+[0;32mI (515) spi_flash: detected chip: generic[0m
+[0;32mI (517) spi_flash: flash io: dio[0m
+[0;33mW (520) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (533) legacy_touch_driver: legacy touch driver is deprecated, please migrate to use driver/touch_sens.h[0m
+[0;32mI (543) main_task: Started on CPU0[0m
+[0;32mI (553) main_task: Calling app_main()[0m
+[0;32mI (583) wifi:wifi driver task: 3ffc05f8, prio:23, stack:6656, core=0[0m
+[0;32mI (593) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (593) wifi:wifi certification version: v7.0[0m
+[0;32mI (593) wifi:config NVS flash: enabled[0m
+[0;32mI (593) wifi:config nano formatting: disabled[0m
+[0;32mI (603) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (603) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (603) wifi:Init management short buffer num: 32[0m
+[0;32mI (613) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (613) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (623) wifi:Init static rx buffer num: 10[0m
+[0;32mI (623) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (633) wifi_init: rx ba win: 6[0m
+[0;32mI (633) wifi_init: accept mbox: 6[0m
+[0;32mI (633) wifi_init: tcpip mbox: 32[0m
+[0;32mI (633) wifi_init: udp mbox: 6[0m
+[0;32mI (643) wifi_init: tcp mbox: 6[0m
+[0;32mI (643) wifi_init: tcp tx win: 5760[0m
+[0;32mI (643) wifi_init: tcp rx win: 5760[0m
+[0;32mI (653) wifi_init: tcp mss: 1440[0m
+[0;32mI (653) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (653) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (663) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (673) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (753) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (783) wifi:mode : sta (d4:8a:fc:cf:a7:f8)[0m
+[0;32mI (783) wifi:enable tsf[0m
+[0;32mI (783) ESP32_TOUCH_MQTT: Conectando a WiFi: David...[0m
+[0;32mI (793) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (803) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (833) ESP32_TOUCH_MQTT: Sistema SPIFFS montado correctamente[0m
+[0;32mI (843) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (853) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (873) wifi:connected with David, aid = 2, channel 1, BW20, bssid = b2:c7:74:be:f6:89[0m
+[0;32mI (873) wifi:security: WPA2-PSK, phy: bgn, rssi: -52[0m
+[0;32mI (873) wifi:pm start, type: 1[0m
+
+[0;32mI (873) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (883) wifi:<ba-add>idx:0 (ifx:0, b2:c7:74:be:f6:89), tid:0, ssn:0, winSize:64[0m
+[0;32mI (893) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (903) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (1933) esp_netif_handlers: sta ip: 192.168.189.200, mask: 255.255.255.0, gw: 192.168.189.44[0m
+[0;32mI (1933) ESP32_TOUCH_MQTT: WiFi conectado correctamente ✅[0m
+[0;32mI (2333) ESP32_TOUCH_MQTT: Calibrando sensores...[0m
+[0;32mI (4333) ESP32_TOUCH_MQTT: ✅ Certificado cargado correctamente desde SPIFFS (1294 bytes)[0m
+[1;31mE (5453) esp-tls-mbedtls: mbedtls_x509_crt_parse of CA cert returned -0x2180[0m
+[1;31mE (5453) esp-tls-mbedtls: Failed to set client configurations, returned [0x8015] (ESP_ERR_MBEDTLS_X509_CRT_PARSE_FAILED)[0m
+[1;31mE (5453) esp-tls: create_ssl_handle failed[0m
+[1;31mE (5463) esp-tls: Failed to open new connection[0m
+[1;31mE (5463) transport_base: Failed to open a new connection[0m
+[1;31mE (5473) mqtt_client: Error transport connect[0m
+[0;33mW (5473) ESP32_TOUCH_MQTT: Desconectado del broker MQTT ⚠️[0m
+[1;31mE (15853) esp-tls-mbedtls: mbedtls_x509_crt_parse of CA cert returned -0x2180[0m
+[1;31mE (15853) esp-tls-mbedtls: Failed to set client configurations, returned [0x8015] (ESP_ERR_MBEDTLS_X509_CRT_PARSE_FAILED)[0m
+[1;31mE (15853) esp-tls: create_ssl_handle failed[0m
+[1;31mE (15863) esp-tls: Failed to open new connection[0m
+[1;31mE (15863) transport_base: Failed to open a new connection[0m
+[1;31mE (15873) mqtt_client: Error transport connect[0m
+[0;33mW (15873) ESP32_TOUCH_MQTT: Desconectado del broker MQTT ⚠️[0m
+[1;31mE (26293) esp-tls-mbedtls: mbedtls_x509_crt_parse of CA cert returned -0x2180[0m
+[1;31mE (26293) esp-tls-mbedtls: Failed to set client configurations, returned [0x8015] (ESP_ERR_MBEDTLS_X509_CRT_PARSE_FAILED)[0m
+[1;31mE (26303) esp-tls: create_ssl_handle failed[0m
+[1;31mE (26303) esp-tls: Failed to open new connection[0m
+[1;31mE (26313) transport_base: Failed to open a new connection[0m
+[1;31mE (26313) mqtt_client: Error transport connect[0m
+[0;33mW (26323) ESP32_TOUCH_MQTT: Desconectado del broker MQTT ⚠️[0m
+[1;31mE (41653) esp-tls-mbedtls: mbedtls_x509_crt_parse of CA cert returned -0x2180[0m
+[1;31mE (41653) esp-tls-mbedtls: Failed to set client configurations, returned [0x8015] (ESP_ERR_MBEDTLS_X509_CRT_PARSE_FAILED)[0m
+[1;31mE (41663) esp-tls: create_ssl_handle failed[0m
+[1;31mE (41663) esp-tls: Failed to open new connection[0m
+[1;31mE (41673) transport_base: Failed to open a new connection[0m
+[1;31mE (41683) mqtt_client: Error transport connect[0m
+[0;33mW (41683) ESP32_TOUCH_MQTT: Desconectado del broker MQTT ⚠️[0m
+[1;31mE (57423) esp-tls-mbedtls: mbedtls_x509_crt_parse of CA cert returned -0x2180[0m
+[1;31mE (57423) esp-tls-mbedtls: Failed to set client configurations, returned [0x8015] (ESP_ERR_MBEDTLS_X509_CRT_PARSE_FAILED)[0m
+[1;31mE (57433) esp-tls: create_ssl_handle failed[0m
+[1;31mE (57433) esp-tls: Failed to open new connection[0m
+[1;31mE (57443) transport_base: Failed to open a new connection[0m
+[1;31mE (57453) mqtt_client: Error transport connect[0m
+[0;33mW (57453) ESP32_TOUCH_MQTT: Desconectado del broker MQTT ⚠️[0m
+[1;31mE (73813) esp-tls-mbedtls: mbedtls_x509_crt_parse of CA cert returned -0x2180[0m
+[1;31mE (73813) esp-tls-mbedtls: Failed to set client configurations, returned [0x8015] (ESP_ERR_MBEDTLS_X509_CRT_PARSE_FAILED)[0m
+[1;31mE (73813) esp-tls: create_ssl_handle failed[0m
+[1;31mE (73823) esp-tls: Failed to open new connection[0m
+[1;31mE (73823) transport_base: Failed to open a new connection[0m
+[1;31mE (73833) mqtt_client: Error transport connect[0m
+[0;33mW (73833) ESP32_TOUCH_MQTT: Desconectado del broker MQTT ⚠️[0m
+[1;31mE (84253) esp-tls-mbedtls: mbedtls_x509_crt_parse of CA cert returned -0x2180[0m
+[1;31mE (84253) esp-tls-mbedtls: Failed to set client configurations, returned [0x8015] (ESP_ERR_MBEDTLS_X509_CRT_PARSE_FAILED)[0m
+[1;31mE (84263) esp-tls: create_ssl_handle failed[0m
+[1;31mE (84263) esp-tls: Failed to open new connection[0m
+[1;31mE (84273) transport_base: Failed to open a new connection[0m
+[1;31mE (84273) mqtt_client: Error transport connect[0m
+[0;33mW (84273) ESP32_TOUCH_MQTT: Desconectado del broker MQTT ⚠️[0m
+[1;31mE (94393) esp-tls-mbedtls: mbedtls_x509_crt_parse of CA cert returned -0x2180[0m
+[1;31mE (94393) esp-tls-mbedtls: Failed to set client configurations, returned [0x8015] (ESP_ERR_MBEDTLS_X509_CRT_PARSE_FAILED)[0m
+[1;31mE (94403) esp-tls: create_ssl_handle failed[0m
+[1;31mE (94403) esp-tls: Failed to open new connection[0m
+[1;31mE (94403) transport_base: Failed to open a new connection[0m
+[1;31mE (94413) mqtt_client: Error transport connect[0m
+[0;33mW (94413) ESP32_TOUCH_MQTT: Desconectado del broker MQTT ⚠️[0m
+[1;31mE (104733) esp-tls-mbedtls: mbedtls_x509_crt_parse of CA cert returned -0x2180[0m
+[1;31mE (104733) esp-tls-mbedtls: Failed to set client configurations, returned [0x8015] (ESP_ERR_MBEDTLS_X509_CRT_PARSE_FAILED)[0m
+[1;31mE (104743) esp-tls: create_ssl_handle failed[0m
+[1;31mE (104743) esp-tls: Failed to open new connection[0m
+[1;31mE (104753) transport_base: Failed to open a new connection[0m
+[1;31mE (104753) mqtt_client: Error transport connect[0m
+[0;33mW (104763) ESP32_TOUCH_MQTT: Desconectado del broker MQTT ⚠️[0m
+[1;31mE (119883) esp-tls-mbedtls: mbedtls_x509_crt_parse of CA cert returned -0x2180[0m
+[1;31mE (119893) esp-tls-mbedtls: Failed to set client configurations, returned [0x8015] (ESP_ERR_MBEDTLS_X509_CRT_PARSE_FAILED)[0m
+[1;31mE (119893) esp-tls: create_ssl_handle failed[0m
+[1;31mE (119903) esp-tls: Failed to open new connection[0m
+[1;31mE (119903) transport_base: Failed to open a new connection[0m
+[1;31mE (119913) mqtt_client: Error transport connect[0m
+[0;33mW (119913) ESP32_TOUCH_MQTT: Desconectado del broker MQTT ⚠️[0m
+[1;31mE (130333) esp-tls-mbedtls: mbedtls_x509_crt_parse of CA cert returned -0x2180[0m
+[1;31mE (130333) esp-tls-mbedtls: Failed to set client configurations, returned [0x8015] (ESP_ERR_MBEDTLS_X509_CRT_PARSE_FAILED)[0m
+[1;31mE (130343) esp-tls: create_ssl_handle failed[0m
+[1;31mE (130343) esp-tls: Failed to open new connection[0m
+[1;31mE (130353) transport_base: Failed to open a new connection[0m
+[1;31mE (130353) mqtt_client: Error transport connect[0m
+[0;33mW (130363) ESP32_TOUCH_MQTT: Desconectado del broker MQTT ⚠️[0m
+[1;31mE (145563) esp-tls-mbedtls: mbedtls_x509_crt_parse of CA cert returned -0x2180[0m
+[1;31mE (145563) esp-tls-mbedtls: Failed to set client configurations, returned [0x8015] (ESP_ERR_MBEDTLS_X509_CRT_PARSE_FAILED)[0m
+[1;31mE (145573) esp-tls: create_ssl_handle failed[0m
+[1;31mE (145573) esp-tls: Failed to open new connection[0m
+[1;31mE (145573) transport_base: Failed to open a new connection[0m
+[1;31mE (145583) mqtt_client: Error transport connect[0m
+[0;33mW (145583) ESP32_TOUCH_MQTT: Desconectado del broker MQTT ⚠️[0m
+[1;31mE (156143) esp-tls-mbedtls: mbedtls_x509_crt_parse of CA cert returned -0x2180[0m
+[1;31mE (156143) esp-tls-mbedtls: Failed to set client configurations, returned [0x8015] (ESP_ERR_MBEDTLS_X509_CRT_PARSE_FAILED)[0m
+[1;31mE (156143) esp-tls: create_ssl_handle failed[0m
+[1;31mE (156153) esp-tls: Failed to open new connection[0m
+[1;31mE (156153) transport_base: Failed to open a new connection[0m
+[1;31mE (156163) mqtt_client: Error transport connect[0m
+[0;33mW (156163) ESP32_TOUCH_MQTT: Desconectado del broker MQTT ⚠️[0m
